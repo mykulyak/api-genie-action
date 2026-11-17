@@ -2,7 +2,7 @@
 
 Lint, format and detect breaking changes in your API specs, right in your pull requests.
 
-The action installs the [API Genie](https://apigenie.pl) CLI, `apigenie`, on a GitHub Actions
+The action installs the [API Genie](https://api-genie.dev) CLI, `apigenie`, on a GitHub Actions
 runner and lints, checks the formatting of, or diffs OpenAPI, Swagger 2.0, AsyncAPI, Protobuf and
 GraphQL files. Issues and changes become annotations on the files of the pull request, and a
 report is added to the job summary. Lint issues can also go to GitHub code scanning, and the diff
@@ -218,9 +218,9 @@ Changes are listed in the [releases](https://github.com/mykulyak/api-genie-actio
 
 ## Links
 
-- [API Genie](https://apigenie.pl): the documentation of the CLI, its
-  [configuration file](https://apigenie.pl/docs/reference/cli/configuration) and
-  [this action](https://apigenie.pl/docs/ci/github-action).
+- [API Genie](https://api-genie.dev): the documentation of the CLI, its
+  [configuration file](https://api-genie.dev/docs/reference/cli/configuration/) and
+  [this action](https://api-genie.dev/docs/ci/github-action/).
 - [CLI releases](https://github.com/mykulyak/api-genie/releases), where the action downloads
   `apigenie` from.
 - [Issues](https://github.com/mykulyak/api-genie-action/issues) of the action.
